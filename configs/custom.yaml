@@ -1,0 +1,10 @@
+source_path: "sourcepath"
+model_path: "modelpath"
+semantic: False        # we skip InverseForm; no semantics/*.npy produced (LiDAR drives ground split)
+affine: True           # per-camera affine color correction (multi-cam exposure)
+unicycle: False
+uc_reg: False
+uc_opt_pos: False      # REQUIRED: train.py:140 reads cfg.uc_opt_pos unconditionally (missing in waymo.yaml -> crash)
+uc_fit_iter: 100
+ignore_dynamic: False
+data_type: waymo       # drives idx%15>=12 train/test split + getNerfppNorm

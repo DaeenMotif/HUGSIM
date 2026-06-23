@@ -1,0 +1,10 @@
+source_path: "sourcepath"
+model_path: "modelpath"
+semantic: True         # v2: ON — InverseForm masks exist for all frames; enables CE loss + stronger ground/static disentanglement
+affine: True
+unicycle: False        # GT-quality boxes; no unicycle refinement needed
+uc_reg: False
+uc_opt_pos: False
+uc_fit_iter: 100
+ignore_dynamic: False
+data_type: waymo

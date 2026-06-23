@@ -1,0 +1,10 @@
+source_path: "sourcepath"
+model_path: "modelpath"
+semantic: True
+affine: True
+unicycle: True         # v3: ON — fit + refine a kinematic trajectory per dynamic vehicle (denoise noisy boxes)
+uc_reg: True           # (not read by train.py; kept for clarity)
+uc_opt_pos: True       # jointly optimize (x,z,yaw) with the unicycle reg during iters 1000-15000
+uc_fit_iter: 500       # per-track unicycle fitting iterations at init
+ignore_dynamic: False
+data_type: waymo

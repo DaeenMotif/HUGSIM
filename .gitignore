@@ -1,0 +1,27 @@
+*.pyc
+.vscode
+.idea
+.DS_Store
+.nfs*
+__pycache__
+*.pth
+output
+build
+shell
+private
+apex
+# pixi environments
+.pixi
+.pixi.bak
+*.egg-info
+
+# ── our consolidated artifacts (regenerable — NOT for GitHub) ──
+datasets/
+models/
+viz/
+logs/*.log
+*.mp4
+*.pt
+*.ckpt
+pixi.toml.orig
+.setup_logs/
